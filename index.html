@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weekly Exercise Plan</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Conservative beginner PRT plan</p>
+      <h1>What exercise to do today</h1>
+      <p class="summary">A simple weekly schedule based on the shared chat: alternate Workout A and B, walk on off days, avoid breath-holding and abdominal pressure spikes.</p>
+    </div>
+    <section class="progression-panel" aria-label="Progression controls">
+      <p class="eyebrow">Progression</p>
+      <div class="progression-row">
+        <button id="decreaseProgression" type="button" aria-label="Decrease progression">−</button>
+        <strong id="progressionLabel">Level 1</strong>
+        <button id="increaseProgression" type="button" aria-label="Increase progression">+</button>
+      </div>
+      <p id="progressionDescription" class="small"></p>
+      <div class="week-toggle" aria-label="Workout week controls">
+        <span>Workout week</span>
+        <button id="previousWeek" type="button" aria-label="Previous workout week">‹</button>
+        <strong id="weekPatternLabel">Week 1</strong>
+        <button id="nextWeek" type="button" aria-label="Next workout week">›</button>
+      </div>
+      <p class="small">Week 1 is A / B / A. Week 2 flips to B / A / B.</p>
+    </section>
+  </header>
+
+  <main>
+    <section class="safety-card">
+      <h2>Belly-bulge safety rule</h2>
+      <div class="lights">
+        <p><strong>Green:</strong> no change, no pain, normal breathing — keep going.</p>
+        <p><strong>Yellow:</strong> bulge increases a little, pressure, or breath-holding — make it easier.</p>
+        <p><strong>Red:</strong> firm/stuck bulge, pain, burning, pulling, nausea, or sharp pressure — stop that exercise.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>This week</h2>
+      <div id="weekGrid" class="week-grid"></div>
+    </section>
+
+    <section>
+      <h2 id="workoutTitle">Workout</h2>
+      <p id="workoutInstructions" class="section-note"></p>
+      <div id="exerciseList" class="exercise-list"></div>
+    </section>
+
+    <section class="avoid-card">
+      <h2>Skip for now</h2>
+      <p>Crunches, sit-ups, planks, leg raises, heavy squats, deadlifts, good mornings, overhead press, farmer carries, heavy leg press, and anything where you hold your breath.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
